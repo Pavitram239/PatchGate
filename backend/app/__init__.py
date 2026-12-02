@@ -1,0 +1,1 @@
+"""PatchGate backend application package."""
